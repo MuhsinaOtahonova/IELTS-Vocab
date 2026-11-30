@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Button, IconButton, Input, Spinner, Text } from "@my-design/ui-web";
 import { storedPicture } from "./pictures";
 
@@ -70,6 +70,33 @@ export function youtubeId(url = ""): string | null {
 
 export const youtubeSearch = (word: string) => `https://www.youtube.com/results?search_query=${encodeURIComponent(`${word} meaning in English`)}`;
 
+/**
+ * Turns a picture from the computer or phone into a small JPEG (longest side 360px), so it can be
+ * saved with the word in this browser and in the account.
+ */
+export function fileToPicture(file: File, max = 360): Promise<string> {
+  return new Promise((resolve, reject) => {
+    if (!file.type.startsWith("image/")) return reject(new Error("not an image"));
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    img.onload = () => {
+      const k = Math.min(1, max / Math.max(img.width, img.height));
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.round(img.width * k);
+      canvas.height = Math.round(img.height * k);
+      const ctx = canvas.getContext("2d");
+      URL.revokeObjectURL(url);
+      if (!ctx) return reject(new Error("no canvas"));
+      ctx.fillStyle = "#fff"; // transparent PNGs get a white background, not black
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      resolve(canvas.toDataURL("image/jpeg", 0.8));
+    };
+    img.onerror = () => (URL.revokeObjectURL(url), reject(new Error("not an image")));
+    img.src = url;
+  });
+}
+
 /** Pick a picture for a word: search free photos, or paste a link. */
 export function PicturePicker({ word, value, onChange }: { word: string; meaning?: string; value?: string; onChange: (url: string | undefined) => void }) {
   const checked = storedPicture(word);
@@ -77,6 +104,21 @@ export function PicturePicker({ word, value, onChange }: { word: string; meaning
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [paste, setPaste] = useState(false);
+  const fileRef = useRef<HTMLInputElement>(null);
+
+  const upload = async (file?: File) => {
+    if (!file) return;
+    setError("");
+    try {
+      onChange(await fileToPicture(file));
+      setResults(null);
+      setPaste(false);
+    } catch {
+      setError("This file is not a picture. Choose a JPG, PNG or similar.");
+    } finally {
+      if (fileRef.current) fileRef.current.value = "";
+    }
+  };
 
   const find = async () => {
     if (!word.trim()) return setError("Write the word first.");
@@ -94,7 +136,7 @@ export function PicturePicker({ word, value, onChange }: { word: string; meaning
   };
 
   return (
-    <div className="pic">
+    <div className="pic" onDragOver={(e) => e.preventDefault()} onDrop={(e) => (e.preventDefault(), upload(e.dataTransfer.files?.[0]))}>
       <div className="pic__row">
         {value ? (
           <span className="pic__chosen">
@@ -110,12 +152,16 @@ export function PicturePicker({ word, value, onChange }: { word: string; meaning
             Checked picture
           </Button>
         )}
+        <Button size="sm" variant="ghost" icon="upload" onClick={() => fileRef.current?.click()}>
+          From computer
+        </Button>
+        <input ref={fileRef} type="file" accept="image/*" hidden onChange={(e) => upload(e.target.files?.[0])} />
         <Button size="sm" variant="ghost" icon="link" onClick={() => setPaste((p) => !p)}>
           Paste link
         </Button>
         {loading && <Spinner size={16} />}
       </div>
-      {paste && <Input size="sm" placeholder="https://… (image address)" value={value ?? ""} onChange={(e) => onChange(e.target.value.trim() || undefined)} />}
+      {paste && <Input size="sm" placeholder="https://… (image address)" value={value?.startsWith("data:") ? "" : (value ?? "")} onChange={(e) => onChange(e.target.value.trim() || undefined)} />}
       {error && <Text size="sm" tone="muted">{error}</Text>}
       {results && results.length > 0 && (
         <div className="pic__grid">
