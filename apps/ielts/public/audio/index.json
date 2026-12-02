@@ -1,1 +1,1874 @@
-{}
+{
+ "govern": {
+  "w": "govern.mp3",
+  "ex": "govern-ex.mp3",
+  "exh": "1gns6or"
+ },
+ "brochure": {
+  "w": "brochure.mp3"
+ },
+ "millipedes": {
+  "w": "millipedes.mp3"
+ },
+ "irrigation": {
+  "w": "irrigation.mp3"
+ },
+ "carved": {
+  "w": "carved.mp3",
+  "ex": "carved-ex.mp3",
+  "exh": "xft2ny"
+ },
+ "pursuits": {
+  "w": "pursuits.mp3",
+  "ex": "pursuits-ex.mp3",
+  "exh": "ujgpb7"
+ },
+ "fuelled": {
+  "w": "fuelled.mp3"
+ },
+ "identical": {
+  "w": "identical.mp3"
+ },
+ "restoration": {
+  "w": "restoration.mp3"
+ },
+ "aide": {
+  "w": "aide.mp3"
+ },
+ "coastal": {
+  "w": "coastal.mp3"
+ },
+ "trap": {
+  "w": "trap.mp3",
+  "ex": "trap-ex.mp3",
+  "exh": "1mf91ec"
+ },
+ "consent": {
+  "w": "consent.mp3",
+  "ex": "consent-ex.mp3",
+  "exh": "11i7zws"
+ },
+ "trunk": {
+  "w": "trunk.mp3",
+  "ex": "trunk-ex.mp3",
+  "exh": "vs1kel"
+ },
+ "detrimental": {
+  "w": "detrimental.mp3",
+  "ex": "detrimental-ex.mp3",
+  "exh": "pj2fre"
+ },
+ "occurning": {
+  "w": "occurning.mp3"
+ },
+ "implementation": {
+  "w": "implementation.mp3",
+  "ex": "implementation-ex.mp3",
+  "exh": "165pkhs"
+ },
+ "sedentary": {
+  "w": "sedentary.mp3",
+  "ex": "sedentary-ex.mp3",
+  "exh": "l4pfmz"
+ },
+ "implicit": {
+  "w": "implicit.mp3"
+ },
+ "endured": {
+  "w": "endured.mp3",
+  "ex": "endured-ex.mp3",
+  "exh": "nl4r4w"
+ },
+ "granted": {
+  "w": "granted.mp3",
+  "ex": "granted-ex.mp3",
+  "exh": "ezmwrh"
+ },
+ "contrary": {
+  "w": "contrary.mp3",
+  "ex": "contrary-ex.mp3",
+  "exh": "bsn2k"
+ },
+ "audience": {
+  "w": "audience.mp3",
+  "ex": "audience-ex.mp3",
+  "exh": "1mw7z8z"
+ },
+ "admission": {
+  "w": "admission.mp3",
+  "ex": "admission-ex.mp3",
+  "exh": "1eyohmg"
+ },
+ "smear": {
+  "w": "smear.mp3",
+  "ex": "smear-ex.mp3",
+  "exh": "1g8kh2t"
+ },
+ "surrender": {
+  "w": "surrender.mp3",
+  "ex": "surrender-ex.mp3",
+  "exh": "1uetp5f"
+ },
+ "gestures": {
+  "w": "gestures.mp3",
+  "ex": "gestures-ex.mp3",
+  "exh": "1y5crxf"
+ },
+ "encountered": {
+  "w": "encountered.mp3",
+  "ex": "encountered-ex.mp3",
+  "exh": "5hity"
+ },
+ "ash": {
+  "w": "ash.mp3",
+  "ex": "ash-ex.mp3",
+  "exh": "afh73y"
+ },
+ "hence": {
+  "w": "hence.mp3",
+  "ex": "hence-ex.mp3",
+  "exh": "1onft7y"
+ },
+ "weapons": {
+  "w": "weapons.mp3",
+  "ex": "weapons-ex.mp3",
+  "exh": "nlwp9p"
+ },
+ "vow": {
+  "w": "vow.mp3",
+  "ex": "vow-ex.mp3",
+  "exh": "1kf0g4b"
+ },
+ "relevance": {
+  "w": "relevance.mp3"
+ },
+ "unequally": {
+  "w": "unequally.mp3"
+ },
+ "rehabilitation": {
+  "w": "rehabilitation.mp3"
+ },
+ "the hestle and bustle": {
+  "w": "the-hestle-and-bustle.mp3"
+ },
+ "scratching": {
+  "w": "scratching.mp3",
+  "ex": "scratching-ex.mp3",
+  "exh": "1p471dw"
+ },
+ "tap": {
+  "w": "tap.mp3",
+  "ex": "tap-ex.mp3",
+  "exh": "nyg7hb"
+ },
+ "ceases to": {
+  "w": "ceases-to.mp3"
+ },
+ "enourmously": {
+  "w": "enourmously.mp3"
+ },
+ "mud": {
+  "w": "mud.mp3",
+  "ex": "mud-ex.mp3",
+  "exh": "158ekcy"
+ },
+ "confined": {
+  "w": "confined.mp3"
+ },
+ "literacy": {
+  "w": "literacy.mp3",
+  "ex": "literacy-ex.mp3",
+  "exh": "6z9fu0"
+ },
+ "breading": {
+  "w": "breading.mp3"
+ },
+ "evolved": {
+  "w": "evolved.mp3",
+  "ex": "evolved-ex.mp3",
+  "exh": "1wpzgx9"
+ },
+ "anticipates": {
+  "w": "anticipates.mp3",
+  "ex": "anticipates-ex.mp3",
+  "exh": "qzp2od"
+ },
+ "occasionally": {
+  "w": "occasionally.mp3"
+ },
+ "shallow": {
+  "w": "shallow.mp3",
+  "ex": "shallow-ex.mp3",
+  "exh": "14um3k6"
+ },
+ "cells": {
+  "w": "cells.mp3",
+  "ex": "cells-ex.mp3",
+  "exh": "5lzyvd"
+ },
+ "appeal": {
+  "w": "appeal.mp3",
+  "ex": "appeal-ex.mp3",
+  "exh": "1brfw1p"
+ },
+ "occupied": {
+  "w": "occupied.mp3",
+  "ex": "occupied-ex.mp3",
+  "exh": "j2ra33"
+ },
+ "derive": {
+  "w": "derive.mp3",
+  "ex": "derive-ex.mp3",
+  "exh": "1i6fv7i"
+ },
+ "particularly": {
+  "w": "particularly.mp3",
+  "ex": "particularly-ex.mp3",
+  "exh": "1ocfj3l"
+ },
+ "preferential": {
+  "w": "preferential.mp3",
+  "ex": "preferential-ex.mp3",
+  "exh": "fm08j5"
+ },
+ "drilled": {
+  "w": "drilled.mp3",
+  "ex": "drilled-ex.mp3",
+  "exh": "otmmj1"
+ },
+ "merchants": {
+  "w": "merchants.mp3"
+ },
+ "precise": {
+  "w": "precise.mp3"
+ },
+ "therefore": {
+  "w": "therefore.mp3",
+  "ex": "therefore-ex.mp3",
+  "exh": "1cun6of"
+ },
+ "patches of": {
+  "w": "patches-of.mp3"
+ },
+ "defend": {
+  "w": "defend.mp3"
+ },
+ "sap": {
+  "w": "sap.mp3",
+  "ex": "sap-ex.mp3",
+  "exh": "c1851r"
+ },
+ "ingenious": {
+  "w": "ingenious.mp3",
+  "ex": "ingenious-ex.mp3",
+  "exh": "41uqi9"
+ },
+ "pots": {
+  "w": "pots.mp3",
+  "ex": "pots-ex.mp3",
+  "exh": "1pbzvuf"
+ },
+ "prosperous": {
+  "w": "prosperous.mp3",
+  "ex": "prosperous-ex.mp3",
+  "exh": "188abwo"
+ },
+ "deliberately": {
+  "w": "deliberately.mp3",
+  "ex": "deliberately-ex.mp3",
+  "exh": "15gvm6"
+ },
+ "origin": {
+  "w": "origin.mp3"
+ },
+ "in order to": {
+  "w": "in-order-to.mp3"
+ },
+ "substances": {
+  "w": "substances.mp3",
+  "ex": "substances-ex.mp3",
+  "exh": "15l7htc"
+ },
+ "shore": {
+  "w": "shore.mp3",
+  "ex": "shore-ex.mp3",
+  "exh": "1e740pr"
+ },
+ "charity shop": {
+  "w": "charity-shop.mp3"
+ },
+ "relieve": {
+  "w": "relieve.mp3",
+  "ex": "relieve-ex.mp3",
+  "exh": "54ka0e"
+ },
+ "primates": {
+  "w": "primates.mp3",
+  "ex": "primates-ex.mp3",
+  "exh": "5yzqjx"
+ },
+ "resembled": {
+  "w": "resembled.mp3",
+  "ex": "resembled-ex.mp3",
+  "exh": "11yyh3d"
+ },
+ "extensively": {
+  "w": "extensively.mp3",
+  "ex": "extensively-ex.mp3",
+  "exh": "1n8pbya"
+ },
+ "heavier": {
+  "w": "heavier.mp3",
+  "ex": "heavier-ex.mp3",
+  "exh": "ozjz8l"
+ },
+ "fungi": {
+  "w": "fungi.mp3"
+ },
+ "devastate": {
+  "w": "devastate.mp3"
+ },
+ "rehearse": {
+  "w": "rehearse.mp3",
+  "ex": "rehearse-ex.mp3",
+  "exh": "1yau7m2"
+ },
+ "enormously": {
+  "w": "enormously.mp3",
+  "ex": "enormously-ex.mp3",
+  "exh": "1orpkfp"
+ },
+ "quay": {
+  "w": "quay.mp3"
+ },
+ "keep something at bay": {
+  "w": "keep-something-at-bay.mp3"
+ },
+ "off the beaten track": {
+  "w": "off-the-beaten-track.mp3"
+ },
+ "treatment": {
+  "w": "treatment.mp3",
+  "ex": "treatment-ex.mp3",
+  "exh": "1728akq"
+ },
+ "preferably": {
+  "w": "preferably.mp3"
+ },
+ "disorderly": {
+  "w": "disorderly.mp3",
+  "ex": "disorderly-ex.mp3",
+  "exh": "zzsc4k"
+ },
+ "donate": {
+  "w": "donate.mp3",
+  "ex": "donate-ex.mp3",
+  "exh": "a97g2f"
+ },
+ "haule": {
+  "w": "haule.mp3"
+ },
+ "scarcer": {
+  "w": "scarcer.mp3"
+ },
+ "further": {
+  "w": "further.mp3",
+  "ex": "further-ex.mp3",
+  "exh": "2egxvh"
+ },
+ "practitioniers": {
+  "w": "practitioniers.mp3"
+ },
+ "bioprosecting": {
+  "w": "bioprosecting.mp3"
+ },
+ "exposure": {
+  "w": "exposure.mp3",
+  "ex": "exposure-ex.mp3",
+  "exh": "87q8yb"
+ },
+ "retreating": {
+  "w": "retreating.mp3",
+  "ex": "retreating-ex.mp3",
+  "exh": "13s7o8j"
+ },
+ "wide": {
+  "w": "wide.mp3",
+  "ex": "wide-ex.mp3",
+  "exh": "8dsm8p"
+ },
+ "resistance": {
+  "w": "resistance.mp3",
+  "ex": "resistance-ex.mp3",
+  "exh": "1uugjjv"
+ },
+ "pressure": {
+  "w": "pressure.mp3",
+  "ex": "pressure-ex.mp3",
+  "exh": "1kk2zhr"
+ },
+ "determine": {
+  "w": "determine.mp3",
+  "ex": "determine-ex.mp3",
+  "exh": "18iw4cw"
+ },
+ "double by 2027": {
+  "w": "double-by-2027.mp3"
+ },
+ "unconscious": {
+  "w": "unconscious.mp3",
+  "ex": "unconscious-ex.mp3",
+  "exh": "actdu4"
+ },
+ "separate": {
+  "w": "separate.mp3",
+  "ex": "separate-ex.mp3",
+  "exh": "yovck"
+ },
+ "arising": {
+  "w": "arising.mp3",
+  "ex": "arising-ex.mp3",
+  "exh": "1jccrpy"
+ },
+ "deplete": {
+  "w": "deplete.mp3",
+  "ex": "deplete-ex.mp3",
+  "exh": "o3zb1d"
+ },
+ "spread": {
+  "w": "spread.mp3",
+  "ex": "spread-ex.mp3",
+  "exh": "u4gvi2"
+ },
+ "supplementary": {
+  "w": "supplementary.mp3"
+ },
+ "arrows": {
+  "w": "arrows.mp3",
+  "ex": "arrows-ex.mp3",
+  "exh": "1m5m2as"
+ },
+ "behavioural": {
+  "w": "behavioural.mp3"
+ },
+ "soil": {
+  "w": "soil.mp3",
+  "ex": "soil-ex.mp3",
+  "exh": "1mojnfu"
+ },
+ "justification": {
+  "w": "justification.mp3"
+ },
+ "guises": {
+  "w": "guises.mp3",
+  "ex": "guises-ex.mp3",
+  "exh": "tivmgy"
+ },
+ "aback": {
+  "w": "aback.mp3"
+ },
+ "exhaled": {
+  "w": "exhaled.mp3",
+  "ex": "exhaled-ex.mp3",
+  "exh": "si5v5u"
+ },
+ "academic": {
+  "w": "academic.mp3",
+  "ex": "academic-ex.mp3",
+  "exh": "1eivok5"
+ },
+ "blossom": {
+  "w": "blossom.mp3",
+  "ex": "blossom-ex.mp3",
+  "exh": "ie56bp"
+ },
+ "conveniently": {
+  "w": "conveniently.mp3"
+ },
+ "pace": {
+  "w": "pace.mp3"
+ },
+ "excessive": {
+  "w": "excessive.mp3",
+  "ex": "excessive-ex.mp3",
+  "exh": "1uuos88"
+ },
+ "rely on": {
+  "w": "rely-on.mp3"
+ },
+ "simmering": {
+  "w": "simmering.mp3",
+  "ex": "simmering-ex.mp3",
+  "exh": "r2wlj8"
+ },
+ "recovery": {
+  "w": "recovery.mp3"
+ },
+ "fragile": {
+  "w": "fragile.mp3",
+  "ex": "fragile-ex.mp3",
+  "exh": "1rbusww"
+ },
+ "rock": {
+  "w": "rock.mp3",
+  "ex": "rock-ex.mp3",
+  "exh": "1u4uhrl"
+ },
+ "staple crops": {
+  "w": "staple-crops.mp3"
+ },
+ "residence": {
+  "w": "residence.mp3"
+ },
+ "seldom": {
+  "w": "seldom.mp3",
+  "ex": "seldom-ex.mp3",
+  "exh": "1uermyn"
+ },
+ "oak": {
+  "w": "oak.mp3",
+  "ex": "oak-ex.mp3",
+  "exh": "1hcg5p"
+ },
+ "fraction of": {
+  "w": "fraction-of.mp3"
+ },
+ "simplified": {
+  "w": "simplified.mp3",
+  "ex": "simplified-ex.mp3",
+  "exh": "1qbeeu7"
+ },
+ "alliance": {
+  "w": "alliance.mp3",
+  "ex": "alliance-ex.mp3",
+  "exh": "136webl"
+ },
+ "attain": {
+  "w": "attain.mp3",
+  "ex": "attain-ex.mp3",
+  "exh": "1ywn5dr"
+ },
+ "enthusiasm": {
+  "w": "enthusiasm.mp3"
+ },
+ "resourceful": {
+  "w": "resourceful.mp3",
+  "ex": "resourceful-ex.mp3",
+  "exh": "ii5ym3"
+ },
+ "rational": {
+  "w": "rational.mp3",
+  "ex": "rational-ex.mp3",
+  "exh": "1hiaqcz"
+ },
+ "nutritional": {
+  "w": "nutritional.mp3"
+ },
+ "wheat": {
+  "w": "wheat.mp3"
+ },
+ "quote": {
+  "w": "quote.mp3",
+  "ex": "quote-ex.mp3",
+  "exh": "jbeirh"
+ },
+ "likelihood": {
+  "w": "likelihood.mp3",
+  "ex": "likelihood-ex.mp3",
+  "exh": "1ksvwe5"
+ },
+ "elevated": {
+  "w": "elevated.mp3",
+  "ex": "elevated-ex.mp3",
+  "exh": "n8fm14"
+ },
+ "defect": {
+  "w": "defect.mp3",
+  "ex": "defect-ex.mp3",
+  "exh": "1an423n"
+ },
+ "seabed": {
+  "w": "seabed.mp3"
+ },
+ "ward": {
+  "w": "ward.mp3"
+ },
+ "destination": {
+  "w": "destination.mp3"
+ },
+ "pharmaceutical": {
+  "w": "pharmaceutical.mp3"
+ },
+ "circulation": {
+  "w": "circulation.mp3",
+  "ex": "circulation-ex.mp3",
+  "exh": "1xvdu7d"
+ },
+ "condiments": {
+  "w": "condiments.mp3"
+ },
+ "cumbersome": {
+  "w": "cumbersome.mp3",
+  "ex": "cumbersome-ex.mp3",
+  "exh": "11hnpit"
+ },
+ "a wealth of": {
+  "w": "a-wealth-of.mp3"
+ },
+ "tube": {
+  "w": "tube.mp3",
+  "ex": "tube-ex.mp3",
+  "exh": "qvoim6"
+ },
+ "wiped out": {
+  "w": "wiped-out.mp3"
+ },
+ "resent": {
+  "w": "resent.mp3",
+  "ex": "resent-ex.mp3",
+  "exh": "12jvgwn"
+ },
+ "knitting": {
+  "w": "knitting.mp3",
+  "ex": "knitting-ex.mp3",
+  "exh": "1so9g3c"
+ },
+ "carrying out": {
+  "w": "carrying-out.mp3"
+ },
+ "feather": {
+  "w": "feather.mp3",
+  "ex": "feather-ex.mp3",
+  "exh": "k134"
+ },
+ "examine": {
+  "w": "examine.mp3",
+  "ex": "examine-ex.mp3",
+  "exh": "lk428h"
+ },
+ "fatigued": {
+  "w": "fatigued.mp3"
+ },
+ "assumptions": {
+  "w": "assumptions.mp3",
+  "ex": "assumptions-ex.mp3",
+  "exh": "1bkn8m3"
+ },
+ "consumption": {
+  "w": "consumption.mp3",
+  "ex": "consumption-ex.mp3",
+  "exh": "3h0odf"
+ },
+ "plots": {
+  "w": "plots.mp3",
+  "ex": "plots-ex.mp3",
+  "exh": "llw8c6"
+ },
+ "marginal": {
+  "w": "marginal.mp3",
+  "ex": "marginal-ex.mp3",
+  "exh": "i6x55u"
+ },
+ "attorney": {
+  "w": "attorney.mp3"
+ },
+ "correlate": {
+  "w": "correlate.mp3"
+ },
+ "eelgrass": {
+  "w": "eelgrass.mp3"
+ },
+ "inferred": {
+  "w": "inferred.mp3"
+ },
+ "orally": {
+  "w": "orally.mp3",
+  "ex": "orally-ex.mp3",
+  "exh": "1aiks0q"
+ },
+ "ought to": {
+  "w": "ought-to.mp3"
+ },
+ "irritates": {
+  "w": "irritates.mp3"
+ },
+ "trade": {
+  "w": "trade.mp3",
+  "ex": "trade-ex.mp3",
+  "exh": "1jbql02"
+ },
+ "recruit": {
+  "w": "recruit.mp3",
+  "ex": "recruit-ex.mp3",
+  "exh": "12i14xg"
+ },
+ "essential": {
+  "w": "essential.mp3",
+  "ex": "essential-ex.mp3",
+  "exh": "1ytto13"
+ },
+ "incorporate": {
+  "w": "incorporate.mp3",
+  "ex": "incorporate-ex.mp3",
+  "exh": "13mrvyp"
+ },
+ "fiddling": {
+  "w": "fiddling.mp3",
+  "ex": "fiddling-ex.mp3",
+  "exh": "1ysprkd"
+ },
+ "foster": {
+  "w": "foster.mp3",
+  "ex": "foster-ex.mp3",
+  "exh": "q2dwwm"
+ },
+ "mementoes": {
+  "w": "mementoes.mp3",
+  "ex": "mementoes-ex.mp3",
+  "exh": "4aoq0j"
+ },
+ "rewards": {
+  "w": "rewards.mp3",
+  "ex": "rewards-ex.mp3",
+  "exh": "enftez"
+ },
+ "gut": {
+  "w": "gut.mp3",
+  "ex": "gut-ex.mp3",
+  "exh": "1rlrtxv"
+ },
+ "vocational": {
+  "w": "vocational.mp3",
+  "ex": "vocational-ex.mp3",
+  "exh": "pk3pgu"
+ },
+ "entities": {
+  "w": "entities.mp3",
+  "ex": "entities-ex.mp3",
+  "exh": "f6l7bv"
+ },
+ "transparency": {
+  "w": "transparency.mp3"
+ },
+ "habitat": {
+  "w": "habitat.mp3",
+  "ex": "habitat-ex.mp3",
+  "exh": "181m6tn"
+ },
+ "disease": {
+  "w": "disease.mp3",
+  "ex": "disease-ex.mp3",
+  "exh": "1j74n37"
+ },
+ "reindeer": {
+  "w": "reindeer.mp3"
+ },
+ "steam": {
+  "w": "steam.mp3",
+  "ex": "steam-ex.mp3",
+  "exh": "tmm937"
+ },
+ "indication": {
+  "w": "indication.mp3"
+ },
+ "remained": {
+  "w": "remained.mp3",
+  "ex": "remained-ex.mp3",
+  "exh": "5rlthx"
+ },
+ "vulnerable": {
+  "w": "vulnerable.mp3",
+  "ex": "vulnerable-ex.mp3",
+  "exh": "10tqo7i"
+ },
+ "fellow": {
+  "w": "fellow.mp3",
+  "ex": "fellow-ex.mp3",
+  "exh": "l6qilz"
+ },
+ "distinction": {
+  "w": "distinction.mp3",
+  "ex": "distinction-ex.mp3",
+  "exh": "j14r6i"
+ },
+ "evidence": {
+  "w": "evidence.mp3",
+  "ex": "evidence-ex.mp3",
+  "exh": "ok19ql"
+ },
+ "contribute": {
+  "w": "contribute.mp3",
+  "ex": "contribute-ex.mp3",
+  "exh": "bzowz2"
+ },
+ "coincide": {
+  "w": "coincide.mp3",
+  "ex": "coincide-ex.mp3",
+  "exh": "1xsg4uw"
+ },
+ "diverge": {
+  "w": "diverge.mp3",
+  "ex": "diverge-ex.mp3",
+  "exh": "r4ntyj"
+ },
+ "compounds": {
+  "w": "compounds.mp3",
+  "ex": "compounds-ex.mp3",
+  "exh": "d9kj0a"
+ },
+ "ancient": {
+  "w": "ancient.mp3",
+  "ex": "ancient-ex.mp3",
+  "exh": "10am4rf"
+ },
+ "abolish": {
+  "w": "abolish.mp3",
+  "ex": "abolish-ex.mp3",
+  "exh": "ct49gt"
+ },
+ "competing": {
+  "w": "competing.mp3"
+ },
+ "surroundings": {
+  "w": "surroundings.mp3"
+ },
+ "retention": {
+  "w": "retention.mp3"
+ },
+ "resurgence": {
+  "w": "resurgence.mp3"
+ },
+ "intonation": {
+  "w": "intonation.mp3",
+  "ex": "intonation-ex.mp3",
+  "exh": "1gjcern"
+ },
+ "frustrating": {
+  "w": "frustrating.mp3",
+  "ex": "frustrating-ex.mp3",
+  "exh": "mwj32i"
+ },
+ "swallow": {
+  "w": "swallow.mp3",
+  "ex": "swallow-ex.mp3",
+  "exh": "19wt6dn"
+ },
+ "derived": {
+  "w": "derived.mp3",
+  "ex": "derived-ex.mp3",
+  "exh": "76psyz"
+ },
+ "chiefly": {
+  "w": "chiefly.mp3"
+ },
+ "arguing": {
+  "w": "arguing.mp3",
+  "ex": "arguing-ex.mp3",
+  "exh": "151l8id"
+ },
+ "soother": {
+  "w": "soother.mp3"
+ },
+ "infants": {
+  "w": "infants.mp3"
+ },
+ "absorbed": {
+  "w": "absorbed.mp3",
+  "ex": "absorbed-ex.mp3",
+  "exh": "1xx55gu"
+ },
+ "quietly": {
+  "w": "quietly.mp3"
+ },
+ "consequences": {
+  "w": "consequences.mp3",
+  "ex": "consequences-ex.mp3",
+  "exh": "57fl19"
+ },
+ "stream of": {
+  "w": "stream-of.mp3"
+ },
+ "shift": {
+  "w": "shift.mp3",
+  "ex": "shift-ex.mp3",
+  "exh": "fvr559"
+ },
+ "circuit": {
+  "w": "circuit.mp3",
+  "ex": "circuit-ex.mp3",
+  "exh": "u889l1"
+ },
+ "rudimentary": {
+  "w": "rudimentary.mp3",
+  "ex": "rudimentary-ex.mp3",
+  "exh": "1p8mdc7"
+ },
+ "decoding": {
+  "w": "decoding.mp3"
+ },
+ "tallying": {
+  "w": "tallying.mp3"
+ },
+ "herd": {
+  "w": "herd.mp3",
+  "ex": "herd-ex.mp3",
+  "exh": "yrfpr1"
+ },
+ "sophisticated": {
+  "w": "sophisticated.mp3"
+ },
+ "vital": {
+  "w": "vital.mp3",
+  "ex": "vital-ex.mp3",
+  "exh": "160j2gr"
+ },
+ "onto": {
+  "w": "onto.mp3",
+  "ex": "onto-ex.mp3",
+  "exh": "fo83j0"
+ },
+ "merely": {
+  "w": "merely.mp3"
+ },
+ "disrupted": {
+  "w": "disrupted.mp3",
+  "ex": "disrupted-ex.mp3",
+  "exh": "pdm1dp"
+ },
+ "pivotal": {
+  "w": "pivotal.mp3"
+ },
+ "emphasise": {
+  "w": "emphasise.mp3",
+  "ex": "emphasise-ex.mp3",
+  "exh": "pce6vw"
+ },
+ "mould": {
+  "w": "mould.mp3",
+  "ex": "mould-ex.mp3",
+  "exh": "13nofo5"
+ },
+ "demands": {
+  "w": "demands.mp3",
+  "ex": "demands-ex.mp3",
+  "exh": "itjire"
+ },
+ "geared": {
+  "w": "geared.mp3",
+  "ex": "geared-ex.mp3",
+  "exh": "eljlm0"
+ },
+ "favour of": {
+  "w": "favour-of.mp3"
+ },
+ "patience": {
+  "w": "patience.mp3"
+ },
+ "denser": {
+  "w": "denser.mp3"
+ },
+ "cognitive": {
+  "w": "cognitive.mp3"
+ },
+ "tendencies": {
+  "w": "tendencies.mp3",
+  "ex": "tendencies-ex.mp3",
+  "exh": "zwry18"
+ },
+ "reveal": {
+  "w": "reveal.mp3",
+  "ex": "reveal-ex.mp3",
+  "exh": "kuemf2"
+ },
+ "paperback": {
+  "w": "paperback.mp3"
+ },
+ "comprehension": {
+  "w": "comprehension.mp3"
+ },
+ "grasp": {
+  "w": "grasp.mp3",
+  "ex": "grasp-ex.mp3",
+  "exh": "s8r2x6"
+ },
+ "knock on": {
+  "w": "knock-on.mp3"
+ },
+ "concerning": {
+  "w": "concerning.mp3",
+  "ex": "concerning-ex.mp3",
+  "exh": "duaohk"
+ },
+ "substance": {
+  "w": "substance.mp3",
+  "ex": "substance-ex.mp3",
+  "exh": "15l7htc"
+ },
+ "prone": {
+  "w": "prone.mp3",
+  "ex": "prone-ex.mp3",
+  "exh": "101gpp6"
+ },
+ "solely": {
+  "w": "solely.mp3",
+  "ex": "solely-ex.mp3",
+  "exh": "1d0qpbr"
+ },
+ "ciculation": {
+  "w": "ciculation.mp3"
+ },
+ "relentless": {
+  "w": "relentless.mp3"
+ },
+ "undermines": {
+  "w": "undermines.mp3",
+  "ex": "undermines-ex.mp3",
+  "exh": "ec08qy"
+ },
+ "to cope": {
+  "w": "to-cope.mp3"
+ },
+ "stream": {
+  "w": "stream.mp3",
+  "ex": "stream-ex.mp3",
+  "exh": "fnxnqz"
+ },
+ "retreat": {
+  "w": "retreat.mp3",
+  "ex": "retreat-ex.mp3",
+  "exh": "13s7o8j"
+ },
+ "scope": {
+  "w": "scope.mp3",
+  "ex": "scope-ex.mp3",
+  "exh": "1wrvety"
+ },
+ "introduced": {
+  "w": "introduced.mp3",
+  "ex": "introduced-ex.mp3",
+  "exh": "xu7x56"
+ },
+ "forecasting": {
+  "w": "forecasting.mp3",
+  "ex": "forecasting-ex.mp3",
+  "exh": "100png0"
+ },
+ "enforcement": {
+  "w": "enforcement.mp3"
+ },
+ "equip": {
+  "w": "equip.mp3"
+ },
+ "foresaw": {
+  "w": "foresaw.mp3"
+ },
+ "accurate": {
+  "w": "accurate.mp3",
+  "ex": "accurate-ex.mp3",
+  "exh": "znsvkx"
+ },
+ "despite": {
+  "w": "despite.mp3"
+ },
+ "remarkably": {
+  "w": "remarkably.mp3",
+  "ex": "remarkably-ex.mp3",
+  "exh": "zebksn"
+ },
+ "faith": {
+  "w": "faith.mp3",
+  "ex": "faith-ex.mp3",
+  "exh": "jc84s8"
+ },
+ "reluctant": {
+  "w": "reluctant.mp3",
+  "ex": "reluctant-ex.mp3",
+  "exh": "w3kpkg"
+ },
+ "hesitant": {
+  "w": "hesitant.mp3",
+  "ex": "hesitant-ex.mp3",
+  "exh": "19uc0to"
+ },
+ "genuinely": {
+  "w": "genuinely.mp3",
+  "ex": "genuinely-ex.mp3",
+  "exh": "14n7cpr"
+ },
+ "catastrophe": {
+  "w": "catastrophe.mp3"
+ },
+ "claimed": {
+  "w": "claimed.mp3",
+  "ex": "claimed-ex.mp3",
+  "exh": "1npe015"
+ },
+ "awkward": {
+  "w": "awkward.mp3",
+  "ex": "awkward-ex.mp3",
+  "exh": "m8f979"
+ },
+ "giant": {
+  "w": "giant.mp3",
+  "ex": "giant-ex.mp3",
+  "exh": "g1tx1u"
+ },
+ "cases": {
+  "w": "cases.mp3",
+  "ex": "cases-ex.mp3",
+  "exh": "wwx3zh"
+ },
+ "clashed": {
+  "w": "clashed.mp3",
+  "ex": "clashed-ex.mp3",
+  "exh": "1kxlfm5"
+ },
+ "unreliable": {
+  "w": "unreliable.mp3"
+ },
+ "intricate": {
+  "w": "intricate.mp3",
+  "ex": "intricate-ex.mp3",
+  "exh": "1bh3l5l"
+ },
+ "bread": {
+  "w": "bread.mp3"
+ },
+ "mistrust": {
+  "w": "mistrust.mp3"
+ },
+ "disregard": {
+  "w": "disregard.mp3",
+  "ex": "disregard-ex.mp3",
+  "exh": "11bd7gn"
+ },
+ "struck": {
+  "w": "struck.mp3",
+  "ex": "struck-ex.mp3",
+  "exh": "1j1vqxx"
+ },
+ "bizarne": {
+  "w": "bizarne.mp3"
+ },
+ "rely": {
+  "w": "rely.mp3"
+ },
+ "consider": {
+  "w": "consider.mp3",
+  "ex": "consider-ex.mp3",
+  "exh": "4elbq8"
+ },
+ "conversely": {
+  "w": "conversely.mp3"
+ },
+ "tended to": {
+  "w": "tended-to.mp3"
+ },
+ "bred": {
+  "w": "bred.mp3",
+  "ex": "bred-ex.mp3",
+  "exh": "816nfy"
+ },
+ "proposed": {
+  "w": "proposed.mp3",
+  "ex": "proposed-ex.mp3",
+  "exh": "1d1h2h"
+ },
+ "broader": {
+  "w": "broader.mp3",
+  "ex": "broader-ex.mp3",
+  "exh": "2q43gd"
+ },
+ "unwillingness": {
+  "w": "unwillingness.mp3"
+ },
+ "embrace": {
+  "w": "embrace.mp3",
+  "ex": "embrace-ex.mp3",
+  "exh": "1y1kzru"
+ },
+ "stems": {
+  "w": "stems.mp3",
+  "ex": "stems-ex.mp3",
+  "exh": "1r1ouie"
+ },
+ "dependability": {
+  "w": "dependability.mp3"
+ },
+ "dealing": {
+  "w": "dealing.mp3",
+  "ex": "dealing-ex.mp3",
+  "exh": "1pczzft"
+ },
+ "provoke": {
+  "w": "provoke.mp3",
+  "ex": "provoke-ex.mp3",
+  "exh": "9edosc"
+ },
+ "slipped away": {
+  "w": "slipped-away.mp3"
+ },
+ "unaware": {
+  "w": "unaware.mp3",
+  "ex": "unaware-ex.mp3",
+  "exh": "1udgh4z"
+ },
+ "occasions": {
+  "w": "occasions.mp3",
+  "ex": "occasions-ex.mp3",
+  "exh": "tqxd24"
+ },
+ "embarrassing": {
+  "w": "embarrassing.mp3",
+  "ex": "embarrassing-ex.mp3",
+  "exh": "1t669qw"
+ },
+ "blunders": {
+  "w": "blunders.mp3",
+  "ex": "blunders-ex.mp3",
+  "exh": "ntmfl"
+ },
+ "disproportionate": {
+  "w": "disproportionate.mp3"
+ },
+ "coverage": {
+  "w": "coverage.mp3",
+  "ex": "coverage-ex.mp3",
+  "exh": "1ljilux"
+ },
+ "reinforcing": {
+  "w": "reinforcing.mp3",
+  "ex": "reinforcing-ex.mp3",
+  "exh": "15vaxyj"
+ },
+ "infallible": {
+  "w": "infallible.mp3",
+  "ex": "infallible-ex.mp3",
+  "exh": "17z2lfq"
+ },
+ "either": {
+  "w": "either.mp3",
+  "ex": "either-ex.mp3",
+  "exh": "a1fcvr"
+ },
+ "diverse": {
+  "w": "diverse.mp3",
+  "ex": "diverse-ex.mp3",
+  "exh": "17fclbz"
+ },
+ "curriculum": {
+  "w": "curriculum.mp3",
+  "ex": "curriculum-ex.mp3",
+  "exh": "z6hww1"
+ },
+ "tuition": {
+  "w": "tuition.mp3",
+  "ex": "tuition-ex.mp3",
+  "exh": "sdawif"
+ },
+ "comprehend": {
+  "w": "comprehend.mp3",
+  "ex": "comprehend-ex.mp3",
+  "exh": "p8wd2q"
+ },
+ "acquire": {
+  "w": "acquire.mp3",
+  "ex": "acquire-ex.mp3",
+  "exh": "xf3gvu"
+ },
+ "assess": {
+  "w": "assess.mp3",
+  "ex": "assess-ex.mp3",
+  "exh": "12k9g8e"
+ },
+ "discipline": {
+  "w": "discipline.mp3",
+  "ex": "discipline-ex.mp3",
+  "exh": "188q7qy"
+ },
+ "undergraduate": {
+  "w": "undergraduate.mp3",
+  "ex": "undergraduate-ex.mp3",
+  "exh": "tv8sni"
+ },
+ "sustainable": {
+  "w": "sustainable.mp3",
+  "ex": "sustainable-ex.mp3",
+  "exh": "dvgwha"
+ },
+ "emission": {
+  "w": "emission.mp3",
+  "ex": "emission-ex.mp3",
+  "exh": "13na009"
+ },
+ "deforestation": {
+  "w": "deforestation.mp3",
+  "ex": "deforestation-ex.mp3",
+  "exh": "uaqwa7"
+ },
+ "conservation": {
+  "w": "conservation.mp3",
+  "ex": "conservation-ex.mp3",
+  "exh": "1xbxiop"
+ },
+ "renewable": {
+  "w": "renewable.mp3",
+  "ex": "renewable-ex.mp3",
+  "exh": "rb0g3r"
+ },
+ "pollutant": {
+  "w": "pollutant.mp3",
+  "ex": "pollutant-ex.mp3",
+  "exh": "10oqrg9"
+ },
+ "drought": {
+  "w": "drought.mp3",
+  "ex": "drought-ex.mp3",
+  "exh": "1p5fsjy"
+ },
+ "biodiversity": {
+  "w": "biodiversity.mp3",
+  "ex": "biodiversity-ex.mp3",
+  "exh": "1w7nbuu"
+ },
+ "innovation": {
+  "w": "innovation.mp3",
+  "ex": "innovation-ex.mp3",
+  "exh": "895t3i"
+ },
+ "automation": {
+  "w": "automation.mp3",
+  "ex": "automation-ex.mp3",
+  "exh": "6ig44s"
+ },
+ "device": {
+  "w": "device.mp3",
+  "ex": "device-ex.mp3",
+  "exh": "afytw9"
+ },
+ "obsolete": {
+  "w": "obsolete.mp3",
+  "ex": "obsolete-ex.mp3",
+  "exh": "dw6hg5"
+ },
+ "virtual": {
+  "w": "virtual.mp3",
+  "ex": "virtual-ex.mp3",
+  "exh": "aoprz1"
+ },
+ "access": {
+  "w": "access.mp3",
+  "ex": "access-ex.mp3",
+  "exh": "1qtz6e8"
+ },
+ "data": {
+  "w": "data.mp3",
+  "ex": "data-ex.mp3",
+  "exh": "16hy5gi"
+ },
+ "digital": {
+  "w": "digital.mp3",
+  "ex": "digital-ex.mp3",
+  "exh": "bepiym"
+ },
+ "breakthrough": {
+  "w": "breakthrough.mp3",
+  "ex": "breakthrough-ex.mp3",
+  "exh": "7fvt32"
+ },
+ "interact": {
+  "w": "interact.mp3",
+  "ex": "interact-ex.mp3",
+  "exh": "ije55u"
+ },
+ "obesity": {
+  "w": "obesity.mp3",
+  "ex": "obesity-ex.mp3",
+  "exh": "1xk9lf3"
+ },
+ "nutrition": {
+  "w": "nutrition.mp3",
+  "ex": "nutrition-ex.mp3",
+  "exh": "1em6u0s"
+ },
+ "epidemic": {
+  "w": "epidemic.mp3",
+  "ex": "epidemic-ex.mp3",
+  "exh": "19yifbs"
+ },
+ "chronic": {
+  "w": "chronic.mp3",
+  "ex": "chronic-ex.mp3",
+  "exh": "1n3idx9"
+ },
+ "therapy": {
+  "w": "therapy.mp3",
+  "ex": "therapy-ex.mp3",
+  "exh": "1b6xl0d"
+ },
+ "well-being": {
+  "w": "well-being.mp3",
+  "ex": "well-being-ex.mp3",
+  "exh": "1x8b1g3"
+ },
+ "prevention": {
+  "w": "prevention.mp3",
+  "ex": "prevention-ex.mp3",
+  "exh": "2ki7w5"
+ },
+ "life expectancy": {
+  "w": "life-expectancy.mp3",
+  "ex": "life-expectancy-ex.mp3",
+  "exh": "1nl6a5c"
+ },
+ "employment": {
+  "w": "employment.mp3",
+  "ex": "employment-ex.mp3",
+  "exh": "194gg56"
+ },
+ "revenue": {
+  "w": "revenue.mp3",
+  "ex": "revenue-ex.mp3",
+  "exh": "10iglkf"
+ },
+ "incentive": {
+  "w": "incentive.mp3",
+  "ex": "incentive-ex.mp3",
+  "exh": "yux3rm"
+ },
+ "productivity": {
+  "w": "productivity.mp3",
+  "ex": "productivity-ex.mp3",
+  "exh": "1acif4d"
+ },
+ "commute": {
+  "w": "commute.mp3",
+  "ex": "commute-ex.mp3",
+  "exh": "1rkfk2z"
+ },
+ "entrepreneur": {
+  "w": "entrepreneur.mp3",
+  "ex": "entrepreneur-ex.mp3",
+  "exh": "sfxf10"
+ },
+ "inflation": {
+  "w": "inflation.mp3",
+  "ex": "inflation-ex.mp3",
+  "exh": "mfu51r"
+ },
+ "sector": {
+  "w": "sector.mp3",
+  "ex": "sector-ex.mp3",
+  "exh": "gw1m7a"
+ },
+ "income": {
+  "w": "income.mp3",
+  "ex": "income-ex.mp3",
+  "exh": "ddjazl"
+ },
+ "urbanisation": {
+  "w": "urbanisation.mp3",
+  "ex": "urbanisation-ex.mp3",
+  "exh": "sdii3d"
+ },
+ "diversity": {
+  "w": "diversity.mp3",
+  "ex": "diversity-ex.mp3",
+  "exh": "1t7apmo"
+ },
+ "inequality": {
+  "w": "inequality.mp3",
+  "ex": "inequality-ex.mp3",
+  "exh": "3yeyg7"
+ },
+ "welfare": {
+  "w": "welfare.mp3",
+  "ex": "welfare-ex.mp3",
+  "exh": "9ma4bp"
+ },
+ "demographic": {
+  "w": "demographic.mp3",
+  "ex": "demographic-ex.mp3",
+  "exh": "1phcink"
+ },
+ "migration": {
+  "w": "migration.mp3",
+  "ex": "migration-ex.mp3",
+  "exh": "5zqelj"
+ },
+ "tradition": {
+  "w": "tradition.mp3",
+  "ex": "tradition-ex.mp3",
+  "exh": "1f51ny"
+ },
+ "generation": {
+  "w": "generation.mp3",
+  "ex": "generation-ex.mp3",
+  "exh": "1v6r443"
+ },
+ "community": {
+  "w": "community.mp3",
+  "ex": "community-ex.mp3",
+  "exh": "dx6don"
+ },
+ "discrimination": {
+  "w": "discrimination.mp3",
+  "ex": "discrimination-ex.mp3",
+  "exh": "63m7xn"
+ },
+ "legislation": {
+  "w": "legislation.mp3",
+  "ex": "legislation-ex.mp3",
+  "exh": "1mv27e"
+ },
+ "regulate": {
+  "w": "regulate.mp3",
+  "ex": "regulate-ex.mp3",
+  "exh": "1bnsiut"
+ },
+ "policy": {
+  "w": "policy.mp3",
+  "ex": "policy-ex.mp3",
+  "exh": "11c78n9"
+ },
+ "enforce": {
+  "w": "enforce.mp3",
+  "ex": "enforce-ex.mp3",
+  "exh": "1wwwk22"
+ },
+ "subsidy": {
+  "w": "subsidy.mp3",
+  "ex": "subsidy-ex.mp3",
+  "exh": "163yfvh"
+ },
+ "impose": {
+  "w": "impose.mp3",
+  "ex": "impose-ex.mp3",
+  "exh": "4ti5x2"
+ },
+ "authority": {
+  "w": "authority.mp3",
+  "ex": "authority-ex.mp3",
+  "exh": "mjm1hm"
+ },
+ "funding": {
+  "w": "funding.mp3",
+  "ex": "funding-ex.mp3",
+  "exh": "1xuku2p"
+ },
+ "mandatory": {
+  "w": "mandatory.mp3",
+  "ex": "mandatory-ex.mp3",
+  "exh": "1sr49dm"
+ },
+ "penalty": {
+  "w": "penalty.mp3",
+  "ex": "penalty-ex.mp3",
+  "exh": "1p3397v"
+ },
+ "fluctuate": {
+  "w": "fluctuate.mp3",
+  "ex": "fluctuate-ex.mp3",
+  "exh": "171l9th"
+ },
+ "plummet": {
+  "w": "plummet.mp3",
+  "ex": "plummet-ex.mp3",
+  "exh": "ldbrsh"
+ },
+ "surge": {
+  "w": "surge.mp3",
+  "ex": "surge-ex.mp3",
+  "exh": "vkambe"
+ },
+ "steady": {
+  "w": "steady.mp3",
+  "ex": "steady-ex.mp3",
+  "exh": "h2xmax"
+ },
+ "peak": {
+  "w": "peak.mp3",
+  "ex": "peak-ex.mp3",
+  "exh": "8mx5i0"
+ },
+ "decline": {
+  "w": "decline.mp3",
+  "ex": "decline-ex.mp3",
+  "exh": "14lf5kk"
+ },
+ "proportion": {
+  "w": "proportion.mp3",
+  "ex": "proportion-ex.mp3",
+  "exh": "7ivpy"
+ },
+ "approximately": {
+  "w": "approximately.mp3",
+  "ex": "approximately-ex.mp3",
+  "exh": "5vkrxq"
+ },
+ "significant": {
+  "w": "significant.mp3",
+  "ex": "significant-ex.mp3",
+  "exh": "1x2dma"
+ },
+ "moreover": {
+  "w": "moreover.mp3",
+  "ex": "moreover-ex.mp3",
+  "exh": "12lqobp"
+ },
+ "nevertheless": {
+  "w": "nevertheless.mp3",
+  "ex": "nevertheless-ex.mp3",
+  "exh": "1s9h45a"
+ },
+ "whereas": {
+  "w": "whereas.mp3",
+  "ex": "whereas-ex.mp3",
+  "exh": "1i5s72k"
+ },
+ "consequently": {
+  "w": "consequently.mp3",
+  "ex": "consequently-ex.mp3",
+  "exh": "xotqja"
+ },
+ "furthermore": {
+  "w": "furthermore.mp3",
+  "ex": "furthermore-ex.mp3",
+  "exh": "dka259"
+ },
+ "albeit": {
+  "w": "albeit.mp3",
+  "ex": "albeit-ex.mp3",
+  "exh": "1gwpdd4"
+ },
+ "notably": {
+  "w": "notably.mp3",
+  "ex": "notably-ex.mp3",
+  "exh": "lt62l2"
+ },
+ "predominantly": {
+  "w": "predominantly.mp3",
+  "ex": "predominantly-ex.mp3",
+  "exh": "1xe3y2p"
+ },
+ "arguably": {
+  "w": "arguably.mp3",
+  "ex": "arguably-ex.mp3",
+  "exh": "51fkj"
+ },
+ "analyse": {
+  "w": "analyse.mp3",
+  "ex": "analyse-ex.mp3",
+  "exh": "15fhud5"
+ },
+ "demonstrate": {
+  "w": "demonstrate.mp3",
+  "ex": "demonstrate-ex.mp3",
+  "exh": "j0051u"
+ },
+ "indicate": {
+  "w": "indicate.mp3",
+  "ex": "indicate-ex.mp3",
+  "exh": "rsxvpc"
+ },
+ "justify": {
+  "w": "justify.mp3",
+  "ex": "justify-ex.mp3",
+  "exh": "ynx22d"
+ },
+ "perceive": {
+  "w": "perceive.mp3",
+  "ex": "perceive-ex.mp3",
+  "exh": "2w65my"
+ },
+ "undermine": {
+  "w": "undermine.mp3",
+  "ex": "undermine-ex.mp3",
+  "exh": "faby0e"
+ },
+ "advocate": {
+  "w": "advocate.mp3",
+  "ex": "advocate-ex.mp3",
+  "exh": "i6a2bt"
+ },
+ "alleviate": {
+  "w": "alleviate.mp3",
+  "ex": "alleviate-ex.mp3",
+  "exh": "eni0my"
+ },
+ "exacerbate": {
+  "w": "exacerbate.mp3",
+  "ex": "exacerbate-ex.mp3",
+  "exh": "1mobofj"
+ },
+ "facilitate": {
+  "w": "facilitate.mp3",
+  "ex": "facilitate-ex.mp3",
+  "exh": "5l2qjp"
+ },
+ "mitigate": {
+  "w": "mitigate.mp3",
+  "ex": "mitigate-ex.mp3",
+  "exh": "1giycaw"
+ },
+ "allocate": {
+  "w": "allocate.mp3",
+  "ex": "allocate-ex.mp3",
+  "exh": "1isoynf"
+ },
+ "attribute": {
+  "w": "attribute.mp3",
+  "ex": "attribute-ex.mp3",
+  "exh": "1d76bct"
+ },
+ "hinder": {
+  "w": "hinder.mp3",
+  "ex": "hinder-ex.mp3",
+  "exh": "r1c9nk"
+ },
+ "implement": {
+  "w": "implement.mp3",
+  "ex": "implement-ex.mp3",
+  "exh": "dx6tgd"
+ },
+ "prioritise": {
+  "w": "prioritise.mp3",
+  "ex": "prioritise-ex.mp3",
+  "exh": "rrr4i4"
+ },
+ "restrict": {
+  "w": "restrict.mp3",
+  "ex": "restrict-ex.mp3",
+  "exh": "1eodsv0"
+ },
+ "adequate": {
+  "w": "adequate.mp3",
+  "ex": "adequate-ex.mp3",
+  "exh": "5ndqh1"
+ },
+ "beneficial": {
+  "w": "beneficial.mp3",
+  "ex": "beneficial-ex.mp3",
+  "exh": "jc2l07"
+ },
+ "controversial": {
+  "w": "controversial.mp3",
+  "ex": "controversial-ex.mp3",
+  "exh": "jqxbq4"
+ },
+ "crucial": {
+  "w": "crucial.mp3",
+  "ex": "crucial-ex.mp3",
+  "exh": "ujcac2"
+ },
+ "inevitable": {
+  "w": "inevitable.mp3",
+  "ex": "inevitable-ex.mp3",
+  "exh": "mkshqs"
+ },
+ "substantial": {
+  "w": "substantial.mp3",
+  "ex": "substantial-ex.mp3",
+  "exh": "w0mmea"
+ },
+ "feasible": {
+  "w": "feasible.mp3",
+  "ex": "feasible-ex.mp3",
+  "exh": "1r2ouqk"
+ },
+ "comprehensive": {
+  "w": "comprehensive.mp3",
+  "ex": "comprehensive-ex.mp3",
+  "exh": "1azqzvi"
+ },
+ "profound": {
+  "w": "profound.mp3",
+  "ex": "profound-ex.mp3",
+  "exh": "emee1i"
+ },
+ "prevalent": {
+  "w": "prevalent.mp3",
+  "ex": "prevalent-ex.mp3",
+  "exh": "179g6sm"
+ },
+ "tremendous": {
+  "w": "tremendous.mp3",
+  "ex": "tremendous-ex.mp3",
+  "exh": "1kd9uf4"
+ },
+ "phenomenon": {
+  "w": "phenomenon.mp3",
+  "ex": "phenomenon-ex.mp3",
+  "exh": "1thxx6t"
+ },
+ "perspective": {
+  "w": "perspective.mp3",
+  "ex": "perspective-ex.mp3",
+  "exh": "1pvuh73"
+ },
+ "consequence": {
+  "w": "consequence.mp3",
+  "ex": "consequence-ex.mp3",
+  "exh": "1gl8je2"
+ },
+ "dilemma": {
+  "w": "dilemma.mp3",
+  "ex": "dilemma-ex.mp3",
+  "exh": "khpvj1"
+ },
+ "drawback": {
+  "w": "drawback.mp3",
+  "ex": "drawback-ex.mp3",
+  "exh": "15jqq6s"
+ },
+ "criterion": {
+  "w": "criterion.mp3",
+  "ex": "criterion-ex.mp3",
+  "exh": "xwlocp"
+ },
+ "hypothesis": {
+  "w": "hypothesis.mp3",
+  "ex": "hypothesis-ex.mp3",
+  "exh": "3y6c69"
+ },
+ "priority": {
+  "w": "priority.mp3",
+  "ex": "priority-ex.mp3",
+  "exh": "vo8j1"
+ },
+ "trend": {
+  "w": "trend.mp3",
+  "ex": "trend-ex.mp3",
+  "exh": "nx5mpr"
+ },
+ "resource": {
+  "w": "resource.mp3",
+  "ex": "resource-ex.mp3",
+  "exh": "u9cj57"
+ },
+ "infrastructure": {
+  "w": "infrastructure.mp3",
+  "ex": "infrastructure-ex.mp3",
+  "exh": "j5ft3v"
+ },
+ "outcome": {
+  "w": "outcome.mp3",
+  "ex": "outcome-ex.mp3",
+  "exh": "1l9gmjq"
+ },
+ "scenario": {
+  "w": "scenario.mp3",
+  "ex": "scenario-ex.mp3",
+  "exh": "tnwadw"
+ },
+ "obstacle": {
+  "w": "obstacle.mp3",
+  "ex": "obstacle-ex.mp3",
+  "exh": "yl6vc4"
+ },
+ "aspect": {
+  "w": "aspect.mp3",
+  "ex": "aspect-ex.mp3",
+  "exh": "1306ymd"
+ }
+}
