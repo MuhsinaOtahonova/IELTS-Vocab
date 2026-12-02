@@ -3,6 +3,7 @@ import { Button, Progress, Text } from "@my-design/ui-web";
 import { useStore, type Word } from "../store";
 import { PicturePicker } from "../media";
 import { pictureCredit } from "../pictures";
+import { playRecorded, preloadRecordings } from "../audio";
 
 // "Study your words": every saved word, one at a time, from the first word to the last,
 // with its picture and meaning. The place is remembered in this browser, by word, so
@@ -58,7 +59,7 @@ if (typeof window !== "undefined" && "speechSynthesis" in window) {
   window.speechSynthesis.addEventListener?.("voiceschanged", () => (chosen = undefined));
 }
 
-function speak(text: string) {
+function speakBrowser(text: string) {
   try {
     const s = window.speechSynthesis;
     if (!s) return;
@@ -73,6 +74,13 @@ function speak(text: string) {
     /* no speech in this browser */
   }
 }
+/** The recorded voice when there is one, else the browser's voice. */
+async function listen(word: string, example?: string) {
+  window.speechSynthesis?.cancel();
+  if (await playRecorded(word, example)) return;
+  speakBrowser(example ?? word);
+}
+
 const canSpeak = typeof window !== "undefined" && "speechSynthesis" in window;
 
 export function StudyWords({ onTest, onBack }: { onTest: () => void; onBack: () => void }) {
@@ -84,6 +92,8 @@ export function StudyWords({ onTest, onBack }: { onTest: () => void; onBack: () 
   const idx = Math.min(i, order.length - 1);
   const w = order[idx];
   const next = order[idx + 1];
+
+  useEffect(preloadRecordings, []);
 
   useEffect(() => {
     if (w) savePlace(w.id);
@@ -147,7 +157,7 @@ export function StudyWords({ onTest, onBack }: { onTest: () => void; onBack: () 
           <div className="study__wordrow">
             <h2 className="study__word">{w.word}</h2>
             {canSpeak && (
-              <Button size="sm" variant="ghost" onClick={() => speak(w.word)} aria-label={`Listen to ${w.word}`}>
+              <Button size="sm" variant="ghost" onClick={() => listen(w.word)} aria-label={`Listen to ${w.word}`}>
                 Listen
               </Button>
             )}
@@ -166,7 +176,7 @@ export function StudyWords({ onTest, onBack }: { onTest: () => void; onBack: () 
             <p className="study__ex">
               “{w.example}”
               {canSpeak && (
-                <button type="button" className="study__listen" onClick={() => speak(w.example)}>Listen</button>
+                <button type="button" className="study__listen" onClick={() => listen(w.word, w.example)}>Listen</button>
               )}
             </p>
           )}
