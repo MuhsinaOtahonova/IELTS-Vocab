@@ -38,14 +38,36 @@ export function studyPlace(order: Word[]): number {
   return Math.max(0, i);
 }
 
+// The browser's own voices differ a lot. Use the most natural English one this device has
+// (the "Natural"/"Online" Microsoft voices, Google's voices in Chrome, Siri-style voices on Apple).
+const PREFERRED = [/natural/i, /online/i, /google uk english female/i, /google uk english/i, /google us english/i, /serena|stephanie|kate|daniel|samantha|karen|moira|ava|evan|zoe/i, /enhanced|premium/i];
+let chosen: SpeechSynthesisVoice | null | undefined;
+function bestVoice(): SpeechSynthesisVoice | null {
+  if (chosen !== undefined) return chosen;
+  const all = window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith("en"));
+  if (!all.length) return null; // the list is not loaded yet; try again next time
+  const score = (v: SpeechSynthesisVoice) => {
+    const i = PREFERRED.findIndex((r) => r.test(v.name));
+    return (i < 0 ? 100 : i) + (v.lang === "en-GB" ? 0 : 0.5) + (v.localService ? 0.2 : 0);
+  };
+  chosen = [...all].sort((a, b) => score(a) - score(b))[0] ?? null;
+  return chosen;
+}
+if (typeof window !== "undefined" && "speechSynthesis" in window) {
+  window.speechSynthesis.getVoices();
+  window.speechSynthesis.addEventListener?.("voiceschanged", () => (chosen = undefined));
+}
+
 function speak(text: string) {
   try {
     const s = window.speechSynthesis;
     if (!s) return;
     s.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = "en-GB";
-    u.rate = 0.9;
+    const v = bestVoice();
+    if (v) u.voice = v;
+    u.lang = v?.lang ?? "en-GB";
+    u.rate = 0.92;
     s.speak(u);
   } catch {
     /* no speech in this browser */
