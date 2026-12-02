@@ -1,12 +1,13 @@
 import { useMemo, useState } from "react";
-import { Button, Card, EmptyState, Icon, SegmentedControl, Steps, Text } from "@my-design/ui-web";
+import { Button, Card, EmptyState, Icon, Progress, SegmentedControl, Steps, Text } from "@my-design/ui-web";
 import type { Page } from "../App";
 import { useStore, weekRange, type Word } from "../store";
 import { Game, gameInfo, pickForReview, type GameMode } from "../games";
 import { PageHeader } from "./common";
+import { StudyWords, studyOrder, studyPlace } from "./Study";
 
 type Scope = "today" | "week" | "all";
-type Active = { kind: "daily"; round: 1 | 2 } | { kind: "free"; mode: GameMode; scope: Scope };
+type Active = { kind: "study" } | { kind: "daily"; round: 1 | 2 } | { kind: "free"; mode: GameMode; scope: Scope };
 
 const scopeLabel: Record<Scope, string> = { today: "Today's words", week: "This week", all: "All words" };
 
@@ -26,7 +27,8 @@ export function PracticePage({ go }: { go: (p: Page) => void }) {
   // Freeze the word set when a game starts, so marking answers does not reshuffle it.
   const [roundWords, setRoundWords] = useState<Word[]>([]);
   const start = (a: Active) => {
-    if (a.kind === "daily") setRoundWords(a.round === 1 ? todays : pickForReview(words, 20));
+    if (a.kind === "study") setRoundWords([]);
+    else if (a.kind === "daily") setRoundWords(a.round === 1 ? todays : pickForReview(words, 20));
     else {
       const base = a.mode === "picture" ? pools[a.scope].filter((w) => w.image) : pools[a.scope];
       setRoundWords(a.scope === "all" ? pickForReview(base, 20) : base);
@@ -42,6 +44,22 @@ export function PracticePage({ go }: { go: (p: Page) => void }) {
         <Card>
           <EmptyState icon="zap" title="Nothing to practise yet" description="Add a few words first. The games use your own words." action={<Button onClick={() => go("today")}>Add words</Button>} />
         </Card>
+      </>
+    );
+  }
+
+  if (active?.kind === "study") {
+    return (
+      <>
+        <div className="game-head">
+          <Button variant="ghost" size="sm" icon="arrowLeft" onClick={() => setActive(null)}>
+            Back
+          </Button>
+          <Text weight="semibold" as="span">Study your words</Text>
+        </div>
+        <div className="game-wrap">
+          <StudyWords onBack={() => setActive(null)} onTest={() => start(todays.length ? { kind: "daily", round: 1 } : { kind: "daily", round: 2 })} />
+        </div>
       </>
     );
   }
@@ -75,12 +93,31 @@ export function PracticePage({ go }: { go: (p: Page) => void }) {
   }
 
   const pool = pools[scope];
+  const place = studyPlace(studyOrder(words));
   return (
     <>
       <PageHeader title="Practice" subtitle="Short games with your own words. Every answer updates how well you know each word." />
 
+      <Card className="daily-card study-card">
+        <div className="daily-card__text">
+          <span className="step-label">Step 1 · Study</span>
+          <Text weight="semibold">Study your words</Text>
+          <Text size="sm" tone="secondary">
+            Go through all {words.length} saved words one by one, from the first to the last, with each picture and meaning. Your place is kept, so you can stop and come back.
+          </Text>
+          <div className="study-card__bar">
+            <Progress value={place} max={words.length} size="sm" showValue={false} />
+            <Text size="sm" tone="muted" as="span">{place ? `Word ${place + 1} of ${words.length} next` : `${words.length} words`}</Text>
+          </div>
+        </div>
+        <Button size="lg" iconRight="arrowRight" onClick={() => start({ kind: "study" })}>
+          {place ? `Continue from ${place + 1}` : "Start studying"}
+        </Button>
+      </Card>
+
       <Card className="daily-card">
         <div className="daily-card__text">
+          <span className="step-label">Step 2 · Test</span>
           <Text weight="semibold">End-of-day review</Text>
           <Text size="sm" tone="secondary">
             {todays.length

@@ -409,3 +409,35 @@ html, body, #root { height: 100%; }
   .passages { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
   .passages .mini-stat__num { font-size: 20px; }
 }
+
+/* Study your words: one word at a time, with picture and meaning */
+.step-label { font-size: var(--md-text-xs); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--md-color-textMuted); }
+.study-card__bar { display: flex; align-items: center; gap: 12px; margin-top: 10px; max-width: 420px; }
+.study-card__bar > :first-child { flex: 1; }
+.study-card__bar > span { white-space: nowrap; }
+.study { display: flex; flex-direction: column; gap: 16px; }
+.study__top { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.study__count { color: var(--md-color-text); font-variant-numeric: tabular-nums; }
+.study__bar { flex: 1; max-width: 380px; }
+.study__card { display: flex; flex-direction: column; border: 1px solid var(--md-color-border); border-radius: var(--md-radius-xl); background: var(--md-color-surface); box-shadow: var(--md-depth-2); overflow: hidden; animation: study-in var(--md-duration-slow) var(--md-ease-standard); }
+.study__img { display: block; width: 100%; height: 300px; object-fit: cover; background: var(--md-color-surfaceSunken); }
+.study__img--empty { display: grid; place-items: center; font-size: 96px; font-weight: 700; text-transform: uppercase; color: var(--md-color-primaryText); background: var(--md-color-primarySoft); }
+.study__body { display: flex; flex-direction: column; gap: 14px; padding: 22px 24px 20px; }
+.study__wordrow { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.study__word { margin: 0; font-size: 34px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
+.study__ex { margin: 0; font-style: italic; color: var(--md-color-textSecondary); }
+.study__listen { margin-left: 8px; border: 0; padding: 0; background: none; font: inherit; font-style: normal; font-size: var(--md-text-sm); color: var(--md-color-primaryText); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.study__nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.study__restart { display: flex; justify-content: center; }
+.study--done { align-items: center; text-align: center; padding: 36px 24px; border: 1px solid var(--md-color-border); border-radius: var(--md-radius-xl); background: var(--md-color-surface); box-shadow: var(--md-depth-2); gap: 12px; }
+.study__msg { max-width: 400px; }
+.study__end { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 6px; }
+@keyframes study-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (max-width: 560px) {
+  .study__img { height: 220px; }
+  .study__word { font-size: 28px; }
+  .study__body { padding: 18px; }
+  .study__hint { display: none; }
+}
+@media (hover: none) { .study__hint { display: none; } }
+@media (prefers-reduced-motion: reduce) { .study__card { animation: none; } }
